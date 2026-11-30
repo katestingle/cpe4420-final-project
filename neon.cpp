@@ -143,8 +143,8 @@ void processSegment(const cv::Mat& frame, cv::Mat& sobelOutput,
             int16x8_t gx_low = vaddq_s16(vaddq_s16(top_diff_low, vshlq_n_s16(middle_diff_low, 1)), bottom_diff_low);
             int16x8_t gx_high = vaddq_s16(vaddq_s16(top_diff_high, vshlq_n_s16(middle_diff_high, 1)), bottom_diff_high);
 
-            int16x8_t gy_low = vsubq_s16(bottom_sum_low, top_sum_low);
-            int16x8_t gy_high = vsubq_s16(bottom_sum_high, top_sum_high);
+            int16x8_t gy_low = vreinterpretq_s16_u16(vsubq_u16(bottom_sum_low, top_sum_low));
+            int16x8_t gy_high = vreinterpretq_s16_u16(vsubq_u16(bottom_sum_high, top_sum_high));
 
             int16x8_t mag_low = vaddq_s16(vabsq_s16(gx_low), vabsq_s16(gy_low));
             int16x8_t mag_high = vaddq_s16(vabsq_s16(gx_high), vabsq_s16(gy_high));
@@ -227,11 +227,11 @@ int main(int argc, char** argv) {
     for (int i = 0; i < iterations; ++i) {
         if (frame.empty()) break;
 
-        startTime = std::chrono::high_resolution_clock::now();
+        startTime = std::chrono::steady_clock::now();
         workers.runRows(rows - 2, [&](int firstRow, int lastRow) {
             processSegment(frame, sobelOutput, firstRow, lastRow);
         });
-        endTime = std::chrono::high_resolution_clock::now();
+        endTime = std::chrono::steady_clock::now();
         totalTime += std::chrono::duration<double, std::milli>(endTime - startTime).count();
 
     }

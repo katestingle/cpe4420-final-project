@@ -94,11 +94,11 @@ int main(int argc, char** argv) {
     for (int i = 0; i < iterations; ++i) {
         if (frame.empty()) break;
 
-        startTime = std::chrono::high_resolution_clock::now();
+        startTime = std::chrono::steady_clock::now();
         workers.runRows(rows - 2, [&](int firstRow, int lastRow) {
             operations::processSegment(frame, sobelOutput, firstRow, lastRow);
         });
-        endTime = std::chrono::high_resolution_clock::now();
+        endTime = std::chrono::steady_clock::now();
         totalTime += std::chrono::duration<double, std::milli>(endTime - startTime).count();
 
     }
