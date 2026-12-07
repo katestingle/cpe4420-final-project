@@ -72,7 +72,10 @@ int main(int argc, char** argv) {
     }
 
     // Set single frame and read it
+    auto frameTimeStart = std::chrono::steady_clock::now();
     video.set(cv::CAP_PROP_POS_FRAMES, 21120);
+    auto frameTimeEnd = std::chrono::steady_clock::now();
+    std::chrono::duration<double, std::milli> frameTime = frameTimeEnd - frameTimeStart;
     cv::Mat frame;
     video.read(frame);
     const int rows = frame.rows;
@@ -161,9 +164,10 @@ int main(int argc, char** argv) {
         const double time = totalTime / iterations;
 
         std::cout << std::fixed << std::setprecision(2);
-        std::cout << "Configuration: optimized_" << threadCount << "T\n";
+        std::cout << "Configuration: baseline_" << threadCount << "T\n";
         std::cout << "Thread count: " << threadCount << "\n";
         std::cout << "Iterations: " << iterations << "\n";
+        std::cout << "Time to seek to frame 21120: " << frameTime.count() << " ms\n";
         std::cout << "Average time per frame: " << time << " ms\n";
         std::cout << "Multithreaded Loop Checksum: " << checksum(sobelOutput) << "\n";
         std::cout << "Scalar Reference Checksum: " << checksum(refSobel) << "\n";
