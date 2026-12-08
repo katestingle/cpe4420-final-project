@@ -5,6 +5,7 @@
 #include <cmath>
 #include <condition_variable>
 #include <cstdint>
+#include <cstdlib>
 #include <filesystem>
 #include <functional>
 #include <iomanip>
@@ -58,7 +59,7 @@ void ensureGrayRingWidth(int width) {
 }
 
 // Tile width counts output pixels; each tile reads a two-pixel horizontal halo.
-int tileWidth = 256;
+int tileWidth;
 
 void processSegment(const cv::Mat& frame, cv::Mat& sobelOutput,
                     int firstOutputRow, int lastOutputRow) {
@@ -99,20 +100,8 @@ int main(int argc, char** argv) {
     // Check number of arguments
     if (argc < 4) {
         std::cout << "Usage: " << argv[0]
-                  << " [thread_count] [video_path] [iterations] [ - | display ]\n";
+                  << " <thread_count> <video_path> <iterations> [ - | display ] [tile_width]\n";
         return 1;
-    }
-
-    if (const char* value = std::getenv("TILING_WIDTH")) {
-        try {
-            std::string text(value);
-            std::size_t parsed = 0;
-            tileWidth = std::stoi(text, &parsed);
-            if (parsed != text.size() || tileWidth <= 0) throw std::invalid_argument("tile width");
-        } catch (const std::exception&) {
-            std::cerr << "TILING_WIDTH must be a positive integer\n";
-            return 1;
-        }
     }
 
     int threadCount = 0;
@@ -132,8 +121,24 @@ int main(int argc, char** argv) {
 
     const int iterations = argc > 3 ? std::stoi(argv[3]) : 1;
 
-    // Output mode: no arg = window, "-" = headless with no files, otherwise display window
+    // No output mode or "-" runs headless; "display" opens a window.
     const bool display = (argc > 4) && std::string(argv[4]) == "display";
+
+    tileWidth = 256;
+    if (argc > 5) {
+        try {
+            const std::string text(argv[5]);
+            std::size_t parsed = 0;
+            tileWidth = std::stoi(text, &parsed);
+            if (parsed != text.size() || tileWidth <= 0) {
+                throw std::invalid_argument("tile width");
+            }
+        }
+        catch (const std::exception &) {
+            std::cerr << "Tile width must be a positive integer: " << argv[5] << "\n";
+            return 1;
+        }
+    }
 
     cv::VideoCapture video(videoPath);
     if (!video.isOpened()) {
