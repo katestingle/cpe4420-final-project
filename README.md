@@ -41,5 +41,5 @@ Where everything is:
 - Correctness test: Printed when 'iterations' > 1 for any of the executeables
 - Raw timing and perf stat output: 
 ```sh
-perf state ./<executeable_name> <participants> <video_path> <iteration> [display|-] [tile_width(if applicable)]
+perf stat ./<executeable_name> <participants> <video_path> <iteration> [display|-] [tile_width(if applicable)]
 ```
