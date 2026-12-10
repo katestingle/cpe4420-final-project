@@ -87,7 +87,7 @@ int main(int argc, char **argv)
     int frameCount = 0;
     int rows;
     int cols;
-    cv::Mat sobelOutput(rows - 2, cols - 2, CV_8UC1);
+    cv::Mat sobelOutput;
 
     // Timing variables
     using namespace std::chrono;
