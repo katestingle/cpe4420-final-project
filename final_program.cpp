@@ -79,15 +79,10 @@ int main(int argc, char **argv)
     const int frameDelayMs = fps > 0.0 ? std::max(1, cvRound(1000.0 / fps)) : 1;
     cv::namedWindow("Output", cv::WINDOW_NORMAL);
 
-    // Set single frame and read it
-    // auto frameTimeStart = std::chrono::steady_clock::now();
-    // auto frameTimeEnd = std::chrono::steady_clock::now();
-    // std::chrono::duration<double, std::milli> frameTime = frameTimeEnd - frameTimeStart;
     cv::Mat frame;
     int frameCount = 0;
-    int rows;
-    int cols;
-    cv::Mat sobelOutput(rows - 2, cols - 2, CV_8UC1);
+    int rows, cols;
+    cv::Mat sobelOutput;
 
     // Timing variables
     using namespace std::chrono;
@@ -109,16 +104,17 @@ int main(int argc, char **argv)
         if (frame.empty())
             break;
 
-        sobelOutput.create(rows - 2, cols - 2, CV_8UC1);
         startTime = std::chrono::steady_clock::now();
+        sobelOutput.create(rows - 2, cols - 2, CV_8UC1);
         workers.runRows(rows - 2, [&](int firstRow, int lastRow)
                         { operations::processSegment(frame, sobelOutput, firstRow, lastRow); });
-        endTime = std::chrono::steady_clock::now();
-        totalTime += std::chrono::duration<double, std::milli>(endTime - startTime).count();
 
         // Display the Sobel output in the window
         cv::imshow("Output", sobelOutput);
         const int key = cv::waitKey(frameDelayMs);
+
+        endTime = std::chrono::steady_clock::now();
+        totalTime += std::chrono::duration<double, std::milli>(endTime - startTime).count();
 
         // Exit conditions: user presses a key, video ends, or frame limit reached
         if (key >= 27 && key <= 127)
