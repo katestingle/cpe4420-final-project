@@ -211,6 +211,7 @@ int main(int argc, char** argv) {
     video.set(cv::CAP_PROP_POS_FRAMES, 21120);
     auto frameTimeEnd = std::chrono::steady_clock::now();
     std::chrono::duration<double, std::milli> frameTime = frameTimeEnd - frameTimeStart;
+    
     cv::Mat frame;
     video.read(frame);
     const int rows = frame.rows;

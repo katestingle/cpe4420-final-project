@@ -200,7 +200,7 @@ void processSegment(const cv::Mat &frame, cv::Mat &sobelOutput,
 int main(int argc, char **argv)
 {
     // Check number of arguments
-    if (argc < 2)
+    if (argc < 2 || argc > 3)
     {
         std::cout << "Usage: " << argv[0]
                   << " [thread_count] [video_path]\n";
