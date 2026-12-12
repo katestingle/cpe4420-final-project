@@ -15,8 +15,9 @@ cmake --build .
 cmake .. 
 make 
 ```
-4 executeables will be built:
+5 executeables will be built:
 - baseline
+- final
 - neon
 - tiling
 - combined
@@ -27,19 +28,18 @@ Where everything is:
     combined_opts.hpp/cpp + row_worker_pool.hpp/cpp
     - Run the most optimized non-baseline version:
     ```sh
-    ./combined 2 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 -
+    ./combined 4 ../../bbb_sunflower_2160p_60fps_normal.mp4
     ```
     baseline.hpp/cpp
     - Run the most optimized version(which happens to be a baseline):
     ```sh
-    ./baseline 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 -
+    ./baseline 4 ../../bbb_sunflower_2160p_60fps_normal.mp4
     ```
 - Code needed to evaluate the two architectural changes: 
-    - tiling.cpp/hpp + row_worker.cpp/hpp
-    - neon.cpp/hpp + row_worker.cpp/hpp
+    - tiling.cpp/hpp + row_worker.cpp/hpp (used old versions with 3000 iternations as parameters)
+    - neon.cpp/hpp + row_worker.cpp/hpp (used old versions with 3000 iternations as parameters)
 - Build and run instructions: README.md(top of this file)
-- Correctness test: Printed when 'iterations' > 1 for any of the executeables
+- Correctness test: Printed when 'iterations' > 1 for any of the executeables(in older versions)
 - Raw timing and perf stat output: 
 ```sh
-perf stat ./<executeable_name> <participants> <video_path> <iteration> [display|-] [tile_width(if applicable)]
-```
+perf stat ./<executeable_name> <participants> <video_path> 
