@@ -1,0 +1,15 @@
+temp=43.8'C
+throttled=0x0
+
+# started on Wed Dec  9 16:44:20 2026
+
+
+ Performance counter stats for './baseline 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 -' (5 runs):
+
+   258,266,809,880      cycles:u                                                                ( +-  0.21% )
+   130,790,672,746      instructions:u                   #    0.51  insn per cycle              ( +-  0.00% )
+
+            38.710 +- 0.145 seconds time elapsed  ( +-  0.37% )
+
+temp=49.1'C
+throttled=0x0

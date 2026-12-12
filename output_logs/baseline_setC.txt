@@ -1,0 +1,17 @@
+temp=43.3'C
+throttled=0x0
+
+# started on Wed Dec  9 17:04:56 2026
+
+
+ Performance counter stats for './baseline 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 -' (5 runs):
+
+   147,197,407,898      task-clock                       #    3.804 CPUs utilized               ( +-  0.41% )
+            15,234      context-switches                 #  103.494 /sec                        ( +-  2.77% )
+               125      cpu-migrations                   #    0.849 /sec                        ( +-  3.74% )
+            80,333      page-faults                      #  545.750 /sec                        ( +-  0.00% )
+
+           38.6907 +- 0.0829 seconds time elapsed  ( +-  0.21% )
+
+temp=46.2'C
+throttled=0x0

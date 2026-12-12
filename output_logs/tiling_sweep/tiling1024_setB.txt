@@ -1,0 +1,14 @@
+temp=40.9'C
+throttled=0x0
+# started on Tue Dec  8 13:01:28 2026
+
+
+ Performance counter stats for './tiling 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 - 1024' (5 runs):
+
+    39,428,684,783      cache-references:u                                                      ( +-  0.00% )
+     1,247,981,739      cache-misses:u                   #    3.17% of all cache refs           ( +-  0.34% )
+
+            50.876 +- 0.636 seconds time elapsed  ( +-  1.25% )
+
+temp=46.2'C
+throttled=0x0

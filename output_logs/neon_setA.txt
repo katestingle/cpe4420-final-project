@@ -1,0 +1,15 @@
+temp=40.4'C
+throttled=0x0
+
+# started on Mon Dec  7 23:04:15 2026
+
+
+ Performance counter stats for './neon 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 -' (5 runs):
+
+   259,016,036,821      cycles:u                                                                ( +-  0.22% )
+   141,466,860,337      instructions:u                   #    0.55  insn per cycle              ( +-  0.00% )
+
+           38.4849 +- 0.0744 seconds time elapsed  ( +-  0.19% )
+
+temp=43.8'C
+throttled=0x0

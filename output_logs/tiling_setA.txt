@@ -1,0 +1,15 @@
+temp=39.4'C
+throttled=0x0
+
+# started on Wed Dec  9 16:20:36 2026
+
+
+ Performance counter stats for './tiling 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 - 4096' (5 runs):
+
+   257,809,313,189      cycles:u                                                                ( +-  0.19% )
+   130,798,040,728      instructions:u                   #    0.51  insn per cycle              ( +-  0.00% )
+
+           38.9820 +- 0.0823 seconds time elapsed  ( +-  0.21% )
+
+temp=46.7'C
+throttled=0x0

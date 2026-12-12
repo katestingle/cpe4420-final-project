@@ -1,0 +1,15 @@
+temp=43.3'C
+throttled=0x0
+
+# started on Wed Dec  9 18:07:09 2026
+
+
+ Performance counter stats for './combined 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 - 4096' (5 runs):
+
+    38,930,116,418      cache-references:u                                                      ( +-  0.04% )
+       728,675,977      cache-misses:u                   #    1.87% of all cache refs           ( +-  1.46% )
+
+           38.6749 +- 0.0866 seconds time elapsed  ( +-  0.22% )
+
+temp=48.7'C
+throttled=0x0

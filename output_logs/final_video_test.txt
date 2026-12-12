@@ -1,0 +1,33 @@
+temp=41.8'C
+throttled=0x0
+Configuration: baseline_4T
+FPS: 20.25
+Average time per frame: 49.39 ms
+Multithreaded Loop Checksum: 1062928822559784689
+Scalar Reference Checksum: 1062928822559784689
+Checksums Match: Yes
+Mean absolute error: 0.000000
+Max difference: 0
+Differing pixels: 0 / 8282404
+# started on Fri Dec 11 11:18:14 2026
+
+
+ Performance counter stats for './final 4 ../../bbb_sunflower_2160p_60fps_normal.mp4':
+
+ 1,728,591,809,961      cycles:u                                                              
+   928,439,008,129      instructions:u                   #    0.54  insn per cycle            
+   500,580,236,330      cache-references:u                                                    
+     8,574,119,648      cache-misses:u                   #    1.71% of all cache refs         
+   990,473,592,457      task-clock                       #    2.714 CPUs utilized             
+         1,208,569      context-switches                 #    1.220 K/sec                     
+            14,925      cpu-migrations                   #   15.069 /sec                      
+            91,488      page-faults                      #   92.368 /sec                      
+
+     364.896559007 seconds time elapsed
+
+     974.642236000 seconds user
+      15.275567000 seconds sys
+
+
+temp=46.7'C
+throttled=0x0

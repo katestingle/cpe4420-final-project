@@ -1,0 +1,10 @@
+./final_program 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 
+Configuration: baseline_4T
+FPS: 20.59
+Average time per frame: 48.57 ms
+Multithreaded Loop Checksum: 14761287704531542645
+Scalar Reference Checksum: 14761287704531542645
+Checksums Match: Yes
+Mean absolute error: 0.000000
+Max difference: 0
+Differing pixels: 0 / 8282404

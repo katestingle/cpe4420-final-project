@@ -1,0 +1,17 @@
+temp=44.8'C
+throttled=0x0
+
+# started on Wed Dec  9 18:19:23 2026
+
+
+ Performance counter stats for './combined 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 - 4096' (5 runs):
+
+   146,255,722,359      task-clock                       #    3.779 CPUs utilized               ( +-  0.06% )
+            15,716      context-switches                 #  107.456 /sec                        ( +-  3.24% )
+               122      cpu-migrations                   #    0.834 /sec                        ( +-  3.52% )
+            80,333      page-faults                      #  549.264 /sec                        ( +-  0.00% )
+
+            38.698 +- 0.150 seconds time elapsed  ( +-  0.39% )
+
+temp=47.2'C
+throttled=0x0

@@ -1,0 +1,16 @@
+temp=40.9'C
+throttled=0x0
+# started on Mon Dec  7 23:21:37 2026
+
+
+ Performance counter stats for './neon 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 -' (5 runs):
+
+   146,320,165,453      task-clock                       #    3.768 CPUs utilized               ( +-  0.14% )
+            15,888      context-switches                 #  108.584 /sec                        ( +-  2.75% )
+               130      cpu-migrations                   #    0.888 /sec                        ( +-  4.90% )
+            80,333      page-faults                      #  549.022 /sec                      
+
+            38.829 +- 0.137 seconds time elapsed  ( +-  0.35% )
+
+temp=44.8'C
+throttled=0x0

@@ -1,0 +1,15 @@
+temp=41.8'C
+throttled=0x0
+
+# started on Mon Dec  7 23:11:55 2026
+
+
+ Performance counter stats for './neon 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 -' (5 runs):
+
+    38,912,832,207      cache-references:u                                                      ( +-  0.04% )
+       760,277,615      cache-misses:u                   #    1.95% of all cache refs           ( +-  3.88% )
+
+           38.6629 +- 0.0633 seconds time elapsed  ( +-  0.16% )
+
+temp=44.3'C
+throttled=0x0

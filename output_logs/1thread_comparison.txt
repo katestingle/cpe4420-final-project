@@ -1,0 +1,49 @@
+Configuration: baseline_1T
+Thread count: 1
+Iterations: 3000
+Time to seek to frame 21120: 9068.98 ms
+Average time per frame: 16.15 ms
+Multithreaded Loop Checksum: 8616923145923758612
+Scalar Reference Checksum: 8616923145923758612
+Checksums Match: Yes
+Mean absolute error: 0.000000
+Max difference: 0
+Differing pixels: 0 / 8282404
+
+Configuration: neon_1T
+Thread count: 1
+Iterations: 3000
+Time to seek to frame 21120: 9058.23 ms
+Average time per frame: 17.10 ms
+Multithreaded Loop Checksum: 8616923145923758612
+Scalar Reference Checksum: 8616923145923758612
+Checksums Match: Yes
+Mean absolute error: 0.000000
+Max difference: 0
+Differing pixels: 0 / 8282404
+
+Configuration: tiling_1T
+Tile width: 256 output pixels
+Thread count: 1
+Iterations: 3000
+Time to seek to frame 21120: 9025.31 ms
+Average time per frame: 25.48 ms
+Multithreaded Loop Checksum: 8616923145923758612
+Scalar Reference Checksum: 8616923145923758612
+Checksums Match: Yes
+Mean absolute error: 0.000000
+Max difference: 0
+Differing pixels: 0 / 8282404
+
+Configuration: combinedOpts_1T
+Tile width: 4096 output pixels
+Thread count: 1
+Iterations: 3000
+Time to seek to frame 21120: 9090.59 ms
+Average time per frame: 18.86 ms
+Multithreaded Loop Checksum: 8616923145923758612
+Scalar Reference Checksum: 8616923145923758612
+Checksums Match: Yes
+Mean absolute error: 0.000000
+Max difference: 0
+Differing pixels: 0 / 8282404

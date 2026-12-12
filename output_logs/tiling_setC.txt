@@ -1,0 +1,17 @@
+temp=44.3'C
+throttled=0x0
+
+# started on Wed Dec  9 16:30:15 2026
+
+
+ Performance counter stats for './tiling 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 - 4096' (5 runs):
+
+   145,711,592,594      task-clock                       #    3.760 CPUs utilized               ( +-  0.20% )
+            17,131      context-switches                 #  117.568 /sec                        ( +-  0.48% )
+               152      cpu-migrations                   #    1.043 /sec                        ( +-  7.04% )
+            80,333      page-faults                      #  551.315 /sec                        ( +-  0.00% )
+
+           38.7500 +- 0.0979 seconds time elapsed  ( +-  0.25% )
+
+temp=48.2'C
+throttled=0x0

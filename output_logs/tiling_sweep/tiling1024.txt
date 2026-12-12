@@ -1,0 +1,38 @@
+Configuration: tiling_1T
+Tile width: 1024 output pixels
+Thread count: 1
+Iterations: 3000
+Time to seek to frame 21120: 8837.19 ms
+Average time per frame: 20.48 ms
+Multithreaded Loop Checksum: 8616923145923758612
+Scalar Reference Checksum: 8616923145923758612
+Checksums Match: Yes
+Mean absolute error: 0.000000
+Max difference: 0
+Differing pixels: 0 / 8282404
+
+Configuration: tiling_2T
+Tile width: 1024 output pixels
+Thread count: 2
+Iterations: 3000
+Time to seek to frame 21120: 9018.15 ms
+Average time per frame: 13.02 ms
+Multithreaded Loop Checksum: 8616923145923758612
+Scalar Reference Checksum: 8616923145923758612
+Checksums Match: Yes
+Mean absolute error: 0.000000
+Max difference: 0
+Differing pixels: 0 / 8282404
+
+Configuration: tiling_4T
+Tile width: 1024 output pixels
+Thread count: 4
+Iterations: 3000
+Time to seek to frame 21120: 8873.96 ms
+Average time per frame: 13.01 ms
+Multithreaded Loop Checksum: 8616923145923758612
+Scalar Reference Checksum: 8616923145923758612
+Checksums Match: Yes
+Mean absolute error: 0.000000
+Max difference: 0
+Differing pixels: 0 / 8282404

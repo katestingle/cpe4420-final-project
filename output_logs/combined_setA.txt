@@ -1,0 +1,15 @@
+temp=41.3'C
+throttled=0x0
+
+# started on Wed Dec  9 17:59:22 2026
+
+
+ Performance counter stats for './combined 4 ../../bbb_sunflower_2160p_60fps_normal.mp4 3000 - 4096' (5 runs):
+
+   257,629,418,840      cycles:u                                                                ( +-  0.37% )
+   141,480,369,111      instructions:u                   #    0.55  insn per cycle              ( +-  0.00% )
+
+            39.285 +- 0.417 seconds time elapsed  ( +-  1.06% )
+
+temp=46.7'C
+throttled=0x0

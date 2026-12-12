@@ -1,0 +1,33 @@
+temp=41.3'C
+throttled=0x0
+Configuration: neon_4T
+FPS: 20.02
+Average time per frame: 49.96 ms
+Multithreaded Loop Checksum: 12908358145147305656
+Scalar Reference Checksum: 12908358145147305656
+Checksums Match: Yes
+Mean absolute error: 0.000000
+Max difference: 0
+Differing pixels: 0 / 8282404
+# started on Fri Dec 11 11:42:14 2026
+
+
+ Performance counter stats for './neon 4 ../../bbb_sunflower_2160p_60fps_normal.mp4':
+
+ 1,773,787,552,978      cycles:u                                                              
+   962,448,798,738      instructions:u                   #    0.54  insn per cycle            
+   512,617,567,897      cache-references:u                                                    
+     8,818,967,311      cache-misses:u                   #    1.72% of all cache refs         
+ 1,016,002,107,757      task-clock                       #    2.693 CPUs utilized             
+         1,209,992      context-switches                 #    1.191 K/sec                     
+            15,335      cpu-migrations                   #   15.093 /sec                      
+            91,487      page-faults                      #   90.046 /sec                      
+
+     377.240729494 seconds time elapsed
+
+     999.951739000 seconds user
+      15.472993000 seconds sys
+
+
+temp=48.7'C
+throttled=0x0

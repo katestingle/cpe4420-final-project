@@ -1,0 +1,26 @@
+Configuration: baseline_4T
+FPS: 63.76
+Average time per frame: 15.68 ms
+Multithreaded Loop Checksum: 14761287704531542645
+Scalar Reference Checksum: 14761287704531542645
+Checksums Match: Yes
+Mean absolute error: 0.000000
+Max difference: 0
+Differing pixels: 0 / 8282404
+
+ Performance counter stats for './final_program 4 ../../bbb_sunflower_2160p_60fps_normal.mp4':
+
+10,533,220,179,268      task-clock                       #    2.628 CPUs utilized             
+        13,307,349      context-switches                 #    1.263 K/sec                     
+           163,650      cpu-migrations                   #   15.537 /sec                      
+           186,117      page-faults                      #   17.670 /sec                      
+ 9,881,598,742,246      instructions                     #    0.52  insn per cycle            
+18,918,058,300,213      cycles                           #    1.796 GHz                       
+    12,770,506,237      branch-misses                                                         
+
+    4007.949659615 seconds time elapsed
+
+   10379.520308000 seconds user
+     146.946262000 seconds sys
+
+
